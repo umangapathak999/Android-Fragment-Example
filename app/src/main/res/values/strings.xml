@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Fragment Example</string>
+    <string name="list_title">Select a Fruit</string>
+    <string name="detail_title">Fruit Details</string>
+    <string name="apple_description">Apples are nutritious fruits that come in various colors and are great for health.</string>
+    <string name="banana_description">Bananas are curved yellow fruits rich in potassium and energy.</string>
+    <string name="orange_description">Oranges are citrus fruits packed with vitamin C.</string>
+    <string name="grape_description">Grapes are small, sweet fruits that grow in clusters.</string>
+    <string name="mango_description">Mangoes are juicy tropical fruits known as the king of fruits.</string>
+</resources>
