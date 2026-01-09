@@ -1,8 +1,12 @@
 package com.example.fragmentexample;
 
+import android.content.Intent;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.FragmentTransaction;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.widget.Toast;
 
 /**
  * MainActivity is the single Activity in this app.
@@ -63,4 +67,22 @@ public class MainActivity extends AppCompatActivity implements ListFragment.OnIt
         // Commit the transaction — this makes the change visible
         transaction.commit();
     }
+
+    //    Option menu
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.main_menu, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        if (item.getItemId() == R.id.menu_example) {
+            startActivity(new Intent(this, MenuDemoActivity.class));
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
+    }
+
+
 }
